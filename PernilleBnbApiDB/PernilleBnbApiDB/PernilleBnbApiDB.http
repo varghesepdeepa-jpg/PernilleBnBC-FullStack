@@ -1,0 +1,6 @@
+@PernilleBnbApiDB_HostAddress = http://localhost:5007
+
+GET {{PernilleBnbApiDB_HostAddress}}/
+Accept: application/json
+
+###
